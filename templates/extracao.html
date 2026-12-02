@@ -1,21 +1,32 @@
 {% extends 'base.html' %}
-{% block title %}Texto Extraido{% endblock %}
+{% block title %}Texto extraído{% endblock %}
 {% block content %}
     <div class="container">
         <div class="row justify-content-center align-items-center min-vh-content">
             <div class="col-md-8">
                 <div class="card p-4 shadow-lg">
                     <h2 class="card-title text-center mb-4">
-                        Edição de texto extraido
+                        Edição de texto extraído
                     </h2>
                     <form action="" method="POST">
                         <div class="mb-3">
                             <label for="texto" class="form-label">
-                                Texto extraido:
+                                Texto extraído:
                             </label>
                             <textarea class="form-control" name="texto" rows="10" required>
                                 {{ texto or '' }}
-                            </textarea>
+                            </textarea> 
+                        </div>
+                        <div class="d-flex justify-content-end">
+                            <a href="/" class="btn btn-primary">
+                                Voltar
+                            </a>
+                            <button type="submit" formaction="/traducao" formmethod="POST" class="btn btn-info ms-3">
+                                Traduzir texto
+                            </button>
+                            <button type="submit" formaction="/exportar" formmethod="POST" class="btn btn-success ms-3">
+                                Exportar texto 
+                            </button>
                         </div>
                     </form>
                 </div>
